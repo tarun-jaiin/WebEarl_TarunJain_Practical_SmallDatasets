@@ -1,0 +1,41 @@
+text,label,sentiment
+This movie was amazing and wonderful,1,Positive
+I absolutely loved this film,1,Positive
+Excellent acting and beautiful story,1,Positive
+The movie was fantastic and entertaining,1,Positive
+A brilliant film with great performances,1,Positive
+I enjoyed every moment of this movie,1,Positive
+Wonderful direction and excellent screenplay,1,Positive
+This film was truly impressive,1,Positive
+Amazing experience and highly recommended,1,Positive
+The story was engaging and emotional,1,Positive
+Great movie with outstanding acting,1,Positive
+One of the best films I have watched,1,Positive
+Beautiful visuals and perfect music,1,Positive
+The actors delivered fantastic performances,1,Positive
+A very enjoyable and entertaining film,1,Positive
+Loved the characters and the story,1,Positive
+This movie exceeded my expectations,1,Positive
+Superb film with excellent direction,1,Positive
+A masterpiece and a wonderful experience,1,Positive
+Highly entertaining and worth watching,1,Positive
+This movie was terrible and boring,0,Negative
+I absolutely hated this film,0,Negative
+Awful acting and terrible story,0,Negative
+The movie was disappointing and dull,0,Negative
+A horrible film with poor performances,0,Negative
+I regret watching this movie,0,Negative
+Terrible direction and boring screenplay,0,Negative
+This film was completely unimpressive,0,Negative
+Waste of time and not recommended,0,Negative
+The story was confusing and boring,0,Negative
+Bad movie with weak acting,0,Negative
+One of the worst films I have watched,0,Negative
+Poor visuals and annoying music,0,Negative
+The actors delivered terrible performances,0,Negative
+A very boring and disappointing film,0,Negative
+Hated the characters and the story,0,Negative
+This movie failed my expectations,0,Negative
+Awful film with poor direction,0,Negative
+A complete disaster and waste of time,0,Negative
+Not entertaining and definitely not worth watching,0,Negative
